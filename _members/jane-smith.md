@@ -1,5 +1,5 @@
 ---
-name: Jane Smith
+name: Peng Wu
 image: images/photo.jpg
 role: principal-investigator
 affiliation: University of Colorado

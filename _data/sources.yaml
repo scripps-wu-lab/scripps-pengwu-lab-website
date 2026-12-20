@@ -1,12 +1,107 @@
-110.	Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity. Wang, C.; Hou, Y.; Zak, J.; Zheng, Q.; Jame-Chenarboo, Z.; McCord, K. A.; Wu, M.; Zhang, D.; Chung, S.; Shi, Y.; Ye, J.; Zhao, Y.; Garabedian, B. M.; Hajjar, S.; Wilson, I. A.; Adibekian, A.; Paulson, J. C.; Teijaro, J. R.; Zhou, X.; Sharpless, K. B.; Macauley, M. S.; Wu, P. Nat. Cancer 2026, doi: 10.1038/s43018-026-01287-z.
-109.	Sialic Acid Augments Therapeutic T Cell Fitness through Cellular Stress Response. Shi, Y.; Hou, Y.; Cui, L.-A. J.; Bashian, E. E.; Zak, J.; Pratumchai, I.; Teijaro, J. R.; Saddawi-Konefka, R.; Gutkind, J. S.; Wu, C.; Wu, P. Nat. Chem. Biol., 2026, doi: 10.1038/s41589-026-02396-7.
-108.	Reading sugars cell by cell. Wang, T; Wu, P. Nat. Chem. Biol. 2026, 22, 1710–1711.
-107.	Exofucosylation Flips the Sialoside-to-Galactoside Checkpoint Switch to Sustain CD8+ Cytotoxic Cell Killing. Gao, T.; Li, Y.; Chen, M.; Han, Z.; Sun, Q.; Ma, Y.; Yates, J. R., III; Wu, P.*; Hong, S.* (*co-corresponding authors) ACS Cent. Sci., 2026, accepted.
-106.	Inhibition of the QPCT–PDIA4 Axis Rescues ΔF508 and N1303K CFTR in Cystic Fibrosis. Sun, L.; Rodriguez, L.; Pankow, S.; Qin; Wu, X.; Wu, P.; Yates, J. R., III. Nat. Commun. 2026, 17, 7340.
-105.	High-sensitive glycomics using seGRAP-mass spectrometry uncovers a conserved N-glycome in single human oocytes. Tursumamat, N.; Liu, Q.; Lu, J.; Guo, S.; Du, S.; Liu, S.; Wu, S.; Li, H.; Wu, P.; Li, B.; Wei, J. Nat. Commun. 2026, 17, 5836.
-104.	Sialic Acids Modulate Immune Responses in Cancer: Therapeutic Opportunities. Bashian, E. E.;  Paulson, J. C.; Wu, P. J. Biol. Chem. 2026, 302, 111245. https://doi.org/10.1016/j.jbc.2026.111245
-103.	Mapping Cellular Targets of Covalent Cancer Drugs in the Entire Mammalian Body. Pang, Z.;  Leung, V. H.;  Wang, C. C.;  Attarpour, A.;  Rinaldi, A.;  Shen, H.;  Moya-Garzon, M. D.;  Sigua, L. H.;  Rammel, C.;  Selke, A.;  Glynn, C.;  Yender, M.;  Xu, S.;  Moslehi, J. J.;  Wu, P.;  Long, J. Z.;  Goubran, M.;  Cravatt, B. F.; Ye, L. Cell 2026, 189, 725–738.e15. https://doi.org/10.1016/j.cell.2025.11.030
-102.	Determinants of Undesired α2-6-Sialoside Formation by Pmst1 M144d. Mozaneh, F.;  Joe, M.;  Wakarchuk, W. W.;  Wu, P.; Macauley, M. S. Org. Biomol. Chem. 2026, 24, 1027–1032. https://doi.org/10.1039/d5ob01796c
-101.	αpd-L1–γδ T Cell Conjugates: Expanding Function Beyond Direct Tumor Killing. Wang, X.; Wu, P. Natl. Sci. Rev. 2025, 12. https://doi.org/10.1093/nsr/nwaf358
-100.	A Vascular-Associated Fibroblastic Cell Controls Pancreatic Islet Immunity. Clarke, D.;  Costanzo, A.;  Sharma, S.;  Kain, L.;  Moremen, K. W.;  Pettus, J.;  Domissy, A.;  Wu, P.;  Nguyen-Ngoc, K.-V.;  Berti, D.;  George, S. C.;  Hughes, C. C. W.;  Sander, M.; Teyton, L. Cell Rep. 2025, 44, 116189. https://doi.org/10.1016/j.celrep.2025.116189
-99
+
+id: doi:10.1038/s43018-026-01287-z
+id: doi:10.1038/s41589-026-02396-7
+id: doi:10.1038/s41589-026-02342-7
+id: doi:10.1021/acscentsci.6c00300
+id: doi:10.1038/s41467-026-74078-w
+id: doi:10.1038/s41467-026-73050-y
+id: doi:10.1016/j.jbc.2026.111245
+id: doi:10.1016/j.cell.2025.11.030
+id: doi:10.1039/d5ob01796c
+id: doi:10.1093/nsr/nwaf358
+id: doi:10.1016/j.celrep.2025.116189
+id: doi:10.1002/anie.202418929
+id: doi:10.1021/acschembio.4c00677
+id: doi:10.1158/2326-6066.CIR-24-0089
+id: doi:10.1016/j.cbpa.2024.102503
+id: doi:10.1016/j.omton.2024.200843
+id: doi:10.1002/adma.202307679
+id: doi:10.1021/jacs.4c08817
+id: doi:10.1038/s41560-024-01670-z
+id: doi:10.1038/s41551-024-01202-w
+id: doi:10.1016/j.chembiol.2024.02.006
+id: doi:10.1021/acscentsci.3c00969
+id: doi:10.1002/ijch.202300081
+id: doi:10.1038/s41467-023-40900-y
+id: doi:10.1021/jacs.3c02602
+id: doi:10.1016/j.joule.2022.12.010
+id: doi:10.1073/pnas.2210562119
+id: doi:10.1021/acschembio.2c00788
+id: doi:10.1126/sciadv.add2337
+id: doi:10.3389/fimmu.2022.904693
+id: doi:10.1021/acscentsci.1c01015
+id: doi:10.1021/acscentsci.1c00064
+id: doi:10.1038/s41557-021-00726-x
+id: doi:10.1021/jacs.0c09306
+id: doi:10.1002/anie.202005934
+id: doi:10.1016/j.cell.2020.09.048
+id: doi:10.1021/acschembio.9b00869
+id: doi:10.1016/j.chembiol.2020.06.015
+id: doi:10.1002/anie.201907410
+id: doi:10.1039/9781788016469-00001
+id: doi:10.1002/anie.201902489
+id: doi:10.1128/mSphere.00142-19
+id: doi:10.1038/s41467-019-09608-w
+id: doi:10.1002/cpch.64
+id: doi:10.1007/s13238-018-0576-x
+id: doi:10.1021/acscentsci.8b00552
+id: doi:10.1073/pnas.1806718115
+id: doi:10.1021/acs.bioconjchem.8b00021
+id: doi:10.1038/s41467-018-03245-5
+id: doi:10.1021/jacs.7b12788
+id: doi:10.1016/j.chembiol.2018.01.010
+id: doi:10.1002/anie.201706535
+id: doi:10.1038/nchembio.2520
+id: doi:10.1002/anie.201712145
+id: doi:10.1021/acschembio.7b00869
+id: doi:10.1002/cbic.201700515
+id: doi:10.1016/j.cbpa.2017.04.018
+id: doi:10.1038/nchem.2796
+id: doi:10.1002/anie.201701160
+id: doi:10.1002/anie.201701162
+id: doi:10.1021/acschembio.6b01089
+id: doi:10.1002/anie.201611048
+id: doi:10.1002/anie.201608807
+id: doi:10.1093/glycob/cww072
+id: doi:10.1016/j.chembiol.2016.04.009
+id: doi:10.1002/anie.201509016
+id: doi:10.1002/chem.201600167
+id: doi:10.1021/ml500348p
+id: doi:10.1002/anie.201407976
+id: doi:10.1002/cbic.201402433
+id: doi:10.1016/j.ydbio.2014.09.010
+id: doi:10.1038/ncomms5981
+id: doi:10.1021/bc400502d
+id: doi:10.1016/j.cbpa.2013.10.012
+id: doi:10.1021/bc400093x
+id: doi:10.1039/c2cs35416k
+id: doi:10.1021/bm3007506
+id: doi:10.1007/7081_2011_72
+id: doi:10.1093/infdis/jis339
+id: doi:10.1016/B978-0-12-388448-0.00029-2
+id: doi:10.1002/asia.201100385
+id: doi:10.3791/2686
+id: doi:10.1002/anie.201101817
+id: doi:10.1016/j.bmcl.2011.05.038
+id: doi:10.1021/cb100284d
+id: doi:10.1002/anie.201100265
+id: doi:10.1021/ja106553e
+id: doi:10.1016/j.carres.2010.03.032
+id: doi:10.1073/pnas.0908248106
+id: doi:10.1002/anie.200806319
+id: doi:10.1038/nprot.2012.045
+id: doi:10.1073/pnas.0911247107
+id: doi:10.1194/jlr.D002790
+id: doi:10.1074/jbc.M109.017236
+id: doi:10.1073/pnas.0807820106
+id: doi:10.1021/ja807334b
+id: doi:10.1002/anie.200705363
+id: doi:10.1002/pola.22178
+id: doi:10.1002/adsc.200505252
+id: doi:10.1002/3527607862.ch12
+id: doi:10.1039/b512021g
+id: doi:10.1021/ed082p1833
+id: doi:10.1021/jo050163b
+id: doi:10.1021/ma047657f
+id: doi:10.1002/anie.200454078
+```

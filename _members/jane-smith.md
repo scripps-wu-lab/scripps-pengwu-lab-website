@@ -2,7 +2,7 @@
 name: Peng Wu
 image: images/photo.jpg
 role: principal-investigator
-affiliation: University of Colorado
+affiliation: Scripps Research
 aliases:
   - J. Smith
   - J Smith

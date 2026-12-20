@@ -7,8 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+The research in our laboratory integrates synthetic chemistry with glycobiology to explore the cellular and molecular mechanisms that regulate immune responses against cancer and human pathogens. We focus on developing tools to probe these processes and translating our discoveries into new therapeutic strategies.
 
 {% include section.html %}
 

@@ -1,7 +1,7 @@
 ---
-name: John Doe
+name: Yingqin Hou
 image: images/photo.jpg
-role: phd
+role: Staff Scientist
 group: alum
 links:
   github: john-doe

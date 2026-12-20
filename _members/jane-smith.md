@@ -1,11 +1,11 @@
 ---
 name: Peng Wu
-image: images/photo.jpg
+image: images/peng wu.jpg
 role: principal-investigator
 affiliation: Scripps Research
 aliases:
-  - J. Smith
-  - J Smith
+  - P. Wu
+  - P Wu
 links:
   home-page: https://janesmith.com
   orcid: 0000-0001-8713-9213

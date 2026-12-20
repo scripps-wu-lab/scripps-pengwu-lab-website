@@ -1,85 +1,20 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.3390/metabo16120953
-  title: Metabolite-Mediated Interactions Between Prochlorococcus and Heterotrophic
-    Bacteria
+- id: doi:10.1016/j.cell.2020.09.048
+  title: Detecting Tumor Antigen-Specific T Cells via Interaction-Dependent Fucosyl-Biotinylation
   authors:
-  - Xiaofeng Chen
+  - Zilei Liu
+  - Jie P. Li
+  - Mingkuan Chen
+  - Mengyao Wu
+  - Yujie Shi
+  - Wei Li
+  - John R. Teijaro
   - Peng Wu
-  - Xu Tang
-  publisher: Metabolites
-  date: '2026-12-01'
-  link: https://doi.org/hcx8gp
-  orcid: 0000-0002-3909-0774
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.3390/fermentation12110521
-  title: Lactic Acid-Enriched Fermentate from Marine-Derived Lacticaseibacillus casei
-    R-1 as a Biological Preservative for Bread
-  authors:
-  - Ling Wang
-  - Ansheng Lu
-  - Mengsi Li
-  - Peng Wu
-  publisher: Fermentation
-  date: '2026-11-07'
-  link: https://doi.org/hcx8gq
-  orcid: 0000-0002-3909-0774
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1111/wej.12410
-  title: "Preparation of free\u2010standing chitosan membranes for <i>Chlorella vulgaris</i>\
-    \ harvest and examination on suppression of algae\u2010fouling properties"
-  authors:
-  - Peng Wu
-  - Zhaokai Wang
-  - Weiwei Liu
-  - Masanao Imai
-  publisher: Water and Environment Journal
-  date: '2018-10-08'
-  link: https://doi.org/gzsgnf
-  orcid: 0000-0002-3909-0774
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1039/c9ew00616h
-  title: "An alginate active layer of polyether sulfone membrane suppresses algae-fouling\
-    \ in repeated filtration of\n                    <i>Chlorella vulgaris</i>\n \
-    \                   for a higher recovery of water permeation flux"
-  authors:
-  - Peng Wu
-  - Xu Tang
-  - Yuansen Liu
-  - Ling Lin
-  - Changan Xu
-  - Masanao Imai
-  publisher: 'Environmental Science: Water Research &amp; Technology'
-  date: '2019-01-01'
-  link: https://doi.org/gzrr9c
-  orcid: 0000-0002-3909-0774
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1080/19443994.2013.768836
-  title: Excellent dyes removal and remarkable molecular size rejection of novel biopolymer
-    composite membrane
-  authors:
-  - Peng Wu
-  - Masanao Imai
-  publisher: Desalination and Water Treatment
-  date: '2013-07-01'
-  link: https://doi.org/hcx8gr
-  orcid: 0000-0002-3909-0774
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.5772/50697
-  title: Novel Biopolymer Composite Membrane Involved with Selective Mass Transfer
-    and Excellent Water Permeability
-  authors:
-  - Peng Wu
-  - Masanao Imai
-  publisher: Advancing Desalination
-  date: '2012-09-14'
-  link: https://doi.org/hcx8gs
-  orcid: 0000-0002-3909-0774
+  publisher: Cell
+  date: '2020-11-01'
+  link: https://doi.org/ghj8hw
+  orcid: 0000-0002-5204-0229
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1371/journal.pcbi.1007128

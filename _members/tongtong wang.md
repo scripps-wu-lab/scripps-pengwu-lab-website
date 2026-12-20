@@ -1,8 +1,8 @@
 ---
-name: Sarah Johnson
+name: Tongtong Wang
 image: images/photo.jpg
-description: Lead Programmer
-role: programmer
+description: Postdoc
+role: postdoc
 links:
   email: sarah.johnson@gmail.com
   twitter: sarahjohnson

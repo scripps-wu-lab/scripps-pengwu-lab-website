@@ -5,7 +5,10 @@
 {% assign png = "images/logo.png" | file_exists %}
 {% assign jpg = "images/logo.jpg" | file_exists %}
 {% assign logo = svg | default: png | default: jpg | default: nil %}
-
+{% if page.url == "/" %}
+  {% assign svg = nil %}
+  {% assign logo = "wix-home/4bddcf_3bc1eef2bd2749f6a623ee13c47308d2~mv2.jpg" %}
+{% endif %}
 <header
   class="background"
   style="--image: url('{{ image | relative_url | uri_escape }}')"

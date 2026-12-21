@@ -89,6 +89,14 @@
     }
   ],
   "news_gallery": [
+    
+    {
+  "title": "Novel Siglec-7 and -9 degrader",
+  "uri": "2026 degrader",
+  "description": "Check out our latest discovery: reshaping the immune microenvironment by degrading Siglec-7 and -9!",
+  "alt": "research pic",
+  "link": "https://www.scripps.edu/news-events/news/degrader-treatment-resistant-tumors/"
+},
     {
       "type": "Image",
       "id": "dataItem-ms3hp2ke",

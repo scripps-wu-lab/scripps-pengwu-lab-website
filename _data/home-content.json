@@ -1,0 +1,531 @@
+{
+  "source": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1",
+  "sections": [
+    {
+      "type": "h1",
+      "text": "Welcome to the Wu Lab\nat Scripps Research"
+    },
+    {
+      "type": "p",
+      "text": "Our Lab at Scripps Research, Department of Molecular and Cellular Biology, focuses on integrating synthetic chemistry with glycobiology to explore the cellular and molecular mechanisms that control immune responses toward cancer and human pathogens. Our website is designed to provide valuable insights into our research, publications, and news updates. We welcome you to explore the world of glycobiology and its implications in immunology and cancer research."
+    },
+    {
+      "type": "h2",
+      "text": "About Us"
+    },
+    {
+      "type": "p",
+      "text": "The research in the Wu laboratory integrates synthetic chemistry with glycobiology to explore the cellular and molecular mechanisms that control immune responses toward cancer and human pathogens."
+    },
+    {
+      "type": "h2",
+      "text": "Our Research Focus"
+    },
+    {
+      "type": "p",
+      "text": "In the Wu Lab, we are dedicated to unraveling the intricate connections between synthetic chemistry and glycobiology. Our team explores the fascinating interplay of cellular and molecular mechanisms that dictate immune responses targeting cancer and human pathogens. Through our collaborative efforts and cutting-edge research, we strive to make significant contributions to the fields of immunology and cancer research. Join us in our journey to decode the complexities of glycobiology and its profound impact on human health."
+    },
+    {
+      "type": "h2",
+      "text": "Latest News & Events"
+    },
+    {
+      "type": "p",
+      "text": "10550 North Torrey Pines Road, La Jolla, CA 92037"
+    },
+    {
+      "type": "p",
+      "text": "MB 208-210"
+    },
+    {
+      "type": "p",
+      "text": "pengwu@scripps.edu"
+    },
+    {
+      "type": "p",
+      "text": "858-784-7626"
+    },
+    {
+      "type": "p",
+      "text": "© 2025 by The Wu Lab"
+    }
+  ],
+  "links": [
+    {
+      "label": "Home",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1"
+    },
+    {
+      "label": "Members",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1/members"
+    },
+    {
+      "label": "Research",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1/research"
+    },
+    {
+      "label": "Publications",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1/publications"
+    },
+    {
+      "label": "Contact",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1/contact"
+    },
+    {
+      "label": "Learn More",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1/members"
+    },
+    {
+      "label": "Read More",
+      "url": "https://pengwu5.wixsite.com/wu-lab-at-scripps--1/research"
+    },
+    {
+      "label": "Bluesky_Logo_Blue",
+      "url": "https://bsky.app/profile/pengwu.bsky.social"
+    },
+    {
+      "label": "pengwu@scripps.edu",
+      "url": "mailto:pengwu@scripps.edu"
+    }
+  ],
+  "news_gallery": [
+    {
+      "type": "Image",
+      "id": "dataItem-ms3hp2ke",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "yco-8"
+      },
+      "title": "Shereen's farewell",
+      "uri": "4bddcf_94bf66c58ec44169b53ca27078d6095c~mv2.jpeg",
+      "description": "Thanks for all your hard work! All the best.",
+      "width": 1920,
+      "height": 1440,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-mnxnzgd0",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "fx8-17"
+      },
+      "title": "Wenjian's farewell party",
+      "uri": "4bddcf_805085435ebd4b88908ee4d58b46cb00~mv2.jpeg",
+      "description": "Best of luck Wenjian! Thank you for your great contributions to the lab.",
+      "width": 1920,
+      "height": 1440,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-mj0qfbi4",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "nbx-5"
+      },
+      "title": "Congrats Dr. Gao!",
+      "uri": "4bddcf_218679cb70ee4c45a57fc83e2e1dff8b~mv2.jpeg",
+      "width": 5712,
+      "height": 4284,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-mj0qdlfj",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "nbx-4"
+      },
+      "title": "Kefei's defense party",
+      "uri": "4bddcf_cfcef18a71204b2dac7b58405cd983a5~mv2.jpeg",
+      "width": 5712,
+      "height": 4284,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-mj0qb8kw",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "nbx-3"
+      },
+      "title": "Kefei's defense party",
+      "uri": "4bddcf_978f343065484df1bd8ee23ff6243607~mv2.jpeg",
+      "width": 3840,
+      "height": 2880,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-mcts8go3",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7ua-0"
+      },
+      "title": "Leigh-Anne's farewell party",
+      "uri": "4bddcf_ec6578c0f47a4fcfb1279cfbaf09969f~mv2.jpeg",
+      "description": "Thank you for your hard work and dedication. Best of luck with your new job!",
+      "width": 2655,
+      "height": 3540,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-matxa4nm",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "o8o-232"
+      },
+      "title": "Commencement 2025",
+      "uri": "4bddcf_369d3d2179904a74996897c144b92ce5~mv2.jpg",
+      "description": "Scripps held the 33rd commencement on Friday. Had two very talented students that graduated. Eleanor Bashian, a joint student with the Paulson lab, discovered that selective removal of Siglec-E ligands via the crispr-mediated KO the enzyme responsible for the creation of Siglec ligands on CD8 T cells can significantly enhance their anti-tumor immunity in multiple mouse solid tumor models by improving CD8⁺ T cell differentiation, tumor infiltration, and cytotoxicity.",
+      "width": 1620,
+      "height": 1080,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-matxa4nm1",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-13"
+      },
+      "title": "Commencement 2025",
+      "uri": "4bddcf_a88634968e554bcbb650959b3729bae8~mv2.jpg",
+      "description": "Yujie Shi, who came to my lab with high recommendations from Prof. Xing Chen, was a key member of the team that developed FucoID. She demonstrated for the first time that we can use this technique to isolate antigen-specific T cells from human cancer patients in collaboration with the Gutkind lab at UCSD. She also developed a method to uncouple T cell proliferation from differentiation, allowing for the generation of large numbers of stem-like T cells suitable for infusion. Congratulations!",
+      "width": 1620,
+      "height": 1080,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-m4tacws41",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-3"
+      },
+      "title": "Ellie's defense",
+      "uri": "4bddcf_641b4c83e4344d358b718dce2340d715~mv2.jpg",
+      "description": "",
+      "width": 2151,
+      "height": 1883,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma1l56p1",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-6"
+      },
+      "title": "Ellie's defense party",
+      "uri": "4bddcf_c3c03e4e241541aa877f83f45f861b3e~mv2.jpeg",
+      "width": 5712,
+      "height": 4284,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma1l56p01",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-5"
+      },
+      "title": "Congratulations Dr. Bashian!",
+      "uri": "4bddcf_19032bfabfb54dc291d90adad7291b7c~mv2.jpeg",
+      "width": 3024,
+      "height": 4032,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma1l56p0",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-4"
+      },
+      "title": "Ellie's defense party",
+      "uri": "4bddcf_89285cfb22fc49a6bdfcc85ab5556637~mv2.jpeg",
+      "width": 5712,
+      "height": 4284,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma5lar8k",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-7"
+      },
+      "title": "Yujie's dissertation defense",
+      "uri": "4bddcf_5e38f4195d65462eaa90dbfd2ea21bd1~mv2.jpeg",
+      "width": 5712,
+      "height": 4284,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma5lcxg1",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-8"
+      },
+      "title": "Yujie's defense party",
+      "uri": "4bddcf_d6e731388bd24295acd57bf9345684ba~mv2.jpeg",
+      "width": 3540,
+      "height": 2655,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma5lexaw",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-9"
+      },
+      "title": "",
+      "uri": "4bddcf_f4c21d034d2c42bca4cde04e4bbef026~mv2.jpeg",
+      "description": "Celebration dinner for Dr. Shi and Dr. Bashian",
+      "width": 2078,
+      "height": 960,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma5lgck1",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-10"
+      },
+      "title": "Congratulations Dr. Shi!",
+      "uri": "4bddcf_f9369d35adda4757bceb7e1e643c531c~mv2.jpeg",
+      "width": 3024,
+      "height": 4032,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-ma60nmdq",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-11"
+      },
+      "title": "Yujie's defense party",
+      "uri": "4bddcf_8e844df697f846b2931e8347f2b95f1c~mv2.jpg",
+      "width": 1778,
+      "height": 1849,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-m4tacws21",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-0"
+      },
+      "title": "Summer Pizza Party",
+      "uri": "821fb2_2e4b7e7bcf354d9fa086110a9532c2d2~mv2.jpg",
+      "description": "Wu Lab celebrates our summer interns with a pizza party!",
+      "width": 3472,
+      "height": 4624,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-m4tacws3",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-1"
+      },
+      "title": "Welcome rotation students!",
+      "uri": "821fb2_8d50420f9b36478e88915faad4b74f23~mv2.jpg",
+      "description": "Dr. Wu cooks dinner with two rotation students and an intern.",
+      "width": 1440,
+      "height": 1080,
+      "alt": ""
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-m4tacws31",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "1.0",
+        "isHidden": false,
+        "sig": "mrk-296"
+      },
+      "title": "Yingqin Hou",
+      "uri": "4bddcf_d640da8eb70c4d798c83204e129f5fe0~mv2.jpg",
+      "description": "Staff scientist Yingqin has published her paper in Cancer Immunology Research. Congratulations!",
+      "width": 2086,
+      "height": 1250,
+      "alt": "",
+      "link": {
+        "href": "https://aacrjournals.org/cancerimmunolres/article/doi/10.1158/2326-6066.CIR-24-0089/750523/Transient-EZH2-Suppression-by-Tazemetostat-during",
+        "target": "_blank",
+        "rel": "noreferrer noopener",
+        "type": "ExternalLink",
+        "id": "dataItem-m4tah870"
+      }
+    },
+    {
+      "type": "Image",
+      "id": "dataItem-m4tacws4",
+      "metaData": {
+        "isPreset": false,
+        "schemaVersion": "2.0",
+        "isHidden": false,
+        "sig": "7a8-2"
+      },
+      "title": "Dr. Wu delivers lecture",
+      "uri": "4bddcf_1645c790c1334c6a818d89c84b7262e2~mv2.jpg",
+      "description": "Dr. Wu visited Institut Pasteur to speak about recent research from the lab.",
+      "width": 1920,
+      "height": 1445,
+      "alt": ""
+    }
+  ],
+  "external_embeds": [
+    "https://www.scripps.edu/news-and-events/"
+  ],
+  "images": [
+    {
+      "file": "images/2bb9e75bc3224cf4b3314fa0e01af8a7.jpg",
+      "url": "https://static.wixstatic.com/media/2bb9e75bc3224cf4b3314fa0e01af8a7.jpg"
+    },
+    {
+      "file": "images/4bddcf_1645c790c1334c6a818d89c84b7262e2~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_1645c790c1334c6a818d89c84b7262e2~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_19032bfabfb54dc291d90adad7291b7c~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_19032bfabfb54dc291d90adad7291b7c~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_218679cb70ee4c45a57fc83e2e1dff8b~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_218679cb70ee4c45a57fc83e2e1dff8b~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_369d3d2179904a74996897c144b92ce5~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_369d3d2179904a74996897c144b92ce5~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_3bc1eef2bd2749f6a623ee13c47308d2~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_3bc1eef2bd2749f6a623ee13c47308d2~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_5e38f4195d65462eaa90dbfd2ea21bd1~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_5e38f4195d65462eaa90dbfd2ea21bd1~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_641b4c83e4344d358b718dce2340d715~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_641b4c83e4344d358b718dce2340d715~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_717ad6d8bd6649eaaaa092d157c46e23~mv2.png",
+      "url": "https://static.wixstatic.com/media/4bddcf_717ad6d8bd6649eaaaa092d157c46e23~mv2.png"
+    },
+    {
+      "file": "images/4bddcf_805085435ebd4b88908ee4d58b46cb00~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_805085435ebd4b88908ee4d58b46cb00~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_89285cfb22fc49a6bdfcc85ab5556637~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_89285cfb22fc49a6bdfcc85ab5556637~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_8e844df697f846b2931e8347f2b95f1c~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_8e844df697f846b2931e8347f2b95f1c~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_94bf66c58ec44169b53ca27078d6095c~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_94bf66c58ec44169b53ca27078d6095c~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_978f343065484df1bd8ee23ff6243607~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_978f343065484df1bd8ee23ff6243607~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_a88634968e554bcbb650959b3729bae8~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_a88634968e554bcbb650959b3729bae8~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_c3c03e4e241541aa877f83f45f861b3e~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_c3c03e4e241541aa877f83f45f861b3e~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_cfcef18a71204b2dac7b58405cd983a5~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_cfcef18a71204b2dac7b58405cd983a5~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_d640da8eb70c4d798c83204e129f5fe0~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/4bddcf_d640da8eb70c4d798c83204e129f5fe0~mv2.jpg"
+    },
+    {
+      "file": "images/4bddcf_d6e731388bd24295acd57bf9345684ba~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_d6e731388bd24295acd57bf9345684ba~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_ec6578c0f47a4fcfb1279cfbaf09969f~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_ec6578c0f47a4fcfb1279cfbaf09969f~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_f4c21d034d2c42bca4cde04e4bbef026~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_f4c21d034d2c42bca4cde04e4bbef026~mv2.jpeg"
+    },
+    {
+      "file": "images/4bddcf_f9369d35adda4757bceb7e1e643c531c~mv2.jpeg",
+      "url": "https://static.wixstatic.com/media/4bddcf_f9369d35adda4757bceb7e1e643c531c~mv2.jpeg"
+    },
+    {
+      "file": "images/821fb2_2e4b7e7bcf354d9fa086110a9532c2d2~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/821fb2_2e4b7e7bcf354d9fa086110a9532c2d2~mv2.jpg"
+    },
+    {
+      "file": "images/821fb2_8d50420f9b36478e88915faad4b74f23~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/821fb2_8d50420f9b36478e88915faad4b74f23~mv2.jpg"
+    },
+    {
+      "file": "images/821fb2_d0a50c942123491dac51f9b22e5a2db3~mv2.jpg",
+      "url": "https://static.wixstatic.com/media/821fb2_d0a50c942123491dac51f9b22e5a2db3~mv2.jpg"
+    }
+  ]
+}

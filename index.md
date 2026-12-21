@@ -1,81 +1,38 @@
 ---
 ---
 
-# scripps-wu-lab's Website
+{% assign home = site.data["home-content"] %}
+{% assign logo = "/images/wix-home/4bddcf_3bc1eef2bd2749f6a623ee13c47308d2~mv2.jpg" %}
+{% assign logo_file = site.static_files | where: "path", logo | first %}
 
-An engaging 1-3 sentence description of your lab.
+# Welcome to the Wu Lab at Scripps Research
 
-{% include section.html %}
+{% if logo_file %}
+![Wu Lab logo]({{ logo | relative_url }})
+{% endif %}
 
-## Highlights
+{{ home.sections[3].text }}
 
-{% capture text %}
+[Our research]({{ "/research/" | relative_url }}) · [Meet the team]({{ "/team/" | relative_url }})
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+## Our Research Focus
 
-{%
-  include button.html
-  link="research"
-  text="See our publications"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+{{ home.sections[5].text }}
 
-{% endcapture %}
+## Latest News & Events
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="research"
-  title="Our Research"
-  text=text
-%}
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
-{%
-  include button.html
-  link="projects"
-  text="Browse our projects"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="projects"
-  title="Our Projects"
-  flip=true
-  style="bare"
-  text=text
-%}
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
-{%
-  include button.html
-  link="team"
-  text="Meet our team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="team"
-  title="Our Team"
-  text=text
-%}
+{% for item in home.news_gallery %}
+  {% assign photo = item.uri | prepend: "/images/wix-home/" %}
+  {% assign photo_file = site.static_files | where: "path", photo | first %}
+  <figure>
+    {% if photo_file %}
+    <img src="{{ photo | relative_url }}" alt="{{ item.title | escape }}" loading="lazy">
+    {% endif %}
+    <figcaption>
+      <strong>{{ item.title | escape }}</strong>
+      {% if item.description and item.description != "" %}
+      <p>{{ item.description | escape }}</p>
+      {% endif %}
+    </figcaption>
+  </figure>
+{% endfor %}

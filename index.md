@@ -132,6 +132,9 @@
             {% if item.description != blank %}
               <p>{{ item.description | escape }}</p>
             {% endif %}
+            {% if item.link and item.link != "" %}
+  <p><a href="{{ item.link | escape }}">{{ item.link_text | default: "Read more" | escape }}</a></p>
+{% endif %}
           </figcaption>
         </figure>
       {% endfor %}

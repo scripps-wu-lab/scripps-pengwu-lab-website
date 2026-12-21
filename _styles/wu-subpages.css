@@ -1,7 +1,59 @@
+/* Change this value to update the shared page and header background. */
+:root { --wu-page-background: #f1f1f9; }
+
+body,
+body > main,
+body > main > section.background {
+  background: var(--wu-page-background);
+}
+
+main:has(.wu-home) > section.background {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+
+header.wu-site-header {
+  position: relative !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 1.25rem clamp(1rem, 8vw, 9rem);
+  background: var(--wu-page-background);
+  border-bottom: 1px solid #25252b;
+  box-shadow: none;
+}
+
+.wu-site-header .wu-site-logo img {
+  display: block;
+  width: clamp(185px, 28vw, 440px);
+  height: auto;
+}
+
+header.wu-site-header nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: auto;
+  gap: .35rem clamp(.5rem, 1.5vw, 1.75rem);
+  text-transform: none;
+}
+
+header.wu-site-header nav a { color: #17171c; }
+header.wu-site-header nav a:hover,
+header.wu-site-header nav a[aria-current="page"] { color: #3948a0; }
+
+@media (max-width: 780px) {
+  header.wu-site-header { flex-direction: column; gap: .75rem; }
+}
+
 .wu-migrated { color: #17171c; max-width: 1050px; margin: auto; }
 .wu-migrated h1, .wu-migrated h2, .wu-migrated h3 { text-transform: none; letter-spacing: normal; }
 .wu-migrated h1, .wu-centered, .wu-page-hero, .wu-contact { text-align: center; }
-.wu-page-hero { background: #f1f1f9; padding: 0 0 1.8rem; margin-bottom: 2rem; }
+.wu-page-hero { background: var(--wu-page-background); padding: 0 0 1.8rem; margin-bottom: 2rem; }
 .wu-page-hero p { max-width: 64ch; margin: 0 auto; padding: 0 1rem; text-align: center; }
 .wu-banner { display: block; width: 100%; aspect-ratio: 5 / 1; object-fit: cover; }
 .wu-pi { display: grid; grid-template-columns: minmax(160px, 1fr) 2fr; gap: 2rem; align-items: start; margin: 2rem 0 3rem; }

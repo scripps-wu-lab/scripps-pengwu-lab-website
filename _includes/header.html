@@ -43,7 +43,14 @@
 
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
-  <nav>
+  <nav aria-label="Main navigation">
+    {% if page.url == "/" %}
+      <a href="{{ '/' | relative_url }}" aria-current="page">Home</a>
+      <a href="{{ '/team/' | relative_url }}">Members</a>
+      <a href="{{ '/research/' | relative_url }}">Research</a>
+      <a href="{{ '/research/' | relative_url }}#all">Publications</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    {% else %}
     {% assign pages = site.pages
       | where_exp: "page", "page.nav"
       | sort: "nav.order"
@@ -58,5 +65,6 @@
         </a>
       {% endif %}
     {% endfor %}
+    {% endif %}
   </nav>
 </header>

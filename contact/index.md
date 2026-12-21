@@ -2,76 +2,8 @@
 title: Contact
 nav:
   order: 5
-  tooltip: Email, address, and location
 ---
 
-# {% include icon.html icon="fa-regular fa-envelope" %}Contact
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-{%
-  include button.html
-  type="email"
-  text="jane@smith.com"
-  link="jane@smith.com"
-%}
-{%
-  include button.html
-  type="phone"
-  text="(555) 867-5309"
-  link="+1-555-867-5309"
-%}
-{%
-  include button.html
-  type="address"
-  tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps"
-%}
-
-{% include section.html %}
-
-{% capture col1 %}
-
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
-
-{% endcapture %}
-
-{% capture col2 %}
-
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
-
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 %}
-
-{% include section.html dark=true %}
-
-{% capture col1 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col2 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col3 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 col3=col3 %}
+<div class="wu-migrated">
+<div class="wu-page-hero"><img class="wu-banner" src="{{ '/images/wix-pages/821fb2_21210e9635a24632870f0249f9852fc2~mv2.jpg' | relative_url }}" alt=""><h1>Contact Us</h1><p>Welcome to the Wu Lab at Scripps Research! We&#x27;d love to hear from you. Feel free to reach out to us with any inquiries, comments, or collaboration opportunities. </p></div><div class="wu-prose wu-contact"><p>10550 North Torrey Pines Road, La Jolla, CA 92037</p><p>MB 208-210</p><p><a href="mailto:pengwu@scripps.edu">pengwu@scripps.edu</a></p><p>858-784-7626</p><p><a href="https://bsky.app/profile/pengwu.bsky.social">@pengwu.bsky.social</a></p><p><a class="wu-action" href="https://www.google.com/maps/search/?api=1&amp;query=10550+North+Torrey+Pines+Road+La+Jolla+CA+92037">Get directions</a></p></div>
+</div>

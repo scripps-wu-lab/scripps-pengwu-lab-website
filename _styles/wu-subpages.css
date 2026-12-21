@@ -1,0 +1,20 @@
+.wu-migrated { color: #17171c; max-width: 1050px; margin: auto; }
+.wu-migrated h1, .wu-migrated h2, .wu-migrated h3 { text-transform: none; letter-spacing: normal; }
+.wu-migrated h1, .wu-centered, .wu-page-hero, .wu-contact { text-align: center; }
+.wu-page-hero { background: #f1f1f9; padding: 0 0 1.8rem; margin-bottom: 2rem; }
+.wu-page-hero p { max-width: 64ch; margin: 0 auto; padding: 0 1rem; text-align: center; }
+.wu-banner { display: block; width: 100%; aspect-ratio: 5 / 1; object-fit: cover; }
+.wu-pi { display: grid; grid-template-columns: minmax(160px, 1fr) 2fr; gap: 2rem; align-items: start; margin: 2rem 0 3rem; }
+.wu-team { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.2rem; margin: 1.5rem 0 3rem; }
+.wu-person { background: #f6f6fb; border: 1px solid #dedee8; }
+.wu-portrait { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.wu-person > div { padding: 0.85rem; }
+.wu-person p, .wu-person h3 { margin: 0 0 0.45rem; }
+.wu-role { font-size: .9rem; }
+.wu-prose { max-width: 76ch; margin: 0 auto; }
+.wu-publications p { padding: 0.85rem 0; border-bottom: 1px solid #dedee8; overflow-wrap: anywhere; }
+.wu-contact p { text-align: center; margin: 0.6rem 0; }
+.wu-research-image { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; }
+.wu-action { display: inline-block; padding: 0.65rem 1.2rem; background: #3948a0; color: #fff; text-decoration: none; }
+@media (max-width: 720px) { .wu-team { grid-template-columns: repeat(2,minmax(0,1fr)); } .wu-pi { gap: 1rem; } }
+@media (max-width: 460px) { .wu-team, .wu-pi { grid-template-columns: 1fr; } }

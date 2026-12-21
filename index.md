@@ -2,36 +2,6 @@
 ---
 {% assign home = site.data["home-content"] %}
 <style>
-  body:has(.wu-home) { background: #f1f1f9; }
-  main:has(.wu-home) > section.background {
-    width: 100%;
-    max-width: none;
-    padding: 0;
-    background: #f1f1f9;
-  }
-  header[data-big].background {
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 1rem 2rem;
-    padding: 1.25rem clamp(1rem, 8vw, 9rem);
-    background: #f1f1f9;
-    border-bottom: 1px solid #25252b;
-    box-shadow: none;
-  }
-  header[data-big].background::before { background-image: none; }
-  header[data-big] .home { flex: 0 1 auto; }
-  header[data-big] .title-text { display: none; }
-  header[data-big] .logo,
-  header[data-big] .logo img {
-    width: clamp(185px, 28vw, 440px);
-    height: auto;
-  }
-  header[data-big] nav {
-    gap: .35rem clamp(.5rem, 1.5vw, 1.75rem);
-    text-transform: none;
-  }
-  header[data-big] nav a { color: #17171c; }
-  header[data-big] nav a[aria-current="page"] { color: #3948a0; }
   .wu-home { color: #17171c; }
   .wu-home .wu-center {
     padding: clamp(2.5rem, 6vw, 5rem) 1.25rem;

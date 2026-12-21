@@ -51,5 +51,8 @@ nav:
 <li>
 <p>A first-in-class dual-targeting degrader, capable of simultaneously eliminating two glycoimmune checkpoint receptors to overcome resistance to anti-PD-1 and anti-CTLA-4 therapies.</p>
 </li>
-</ul><img class="wu-research-image" src="{{ '/images/wix-pages/ad420a_57a5ea50786d49dbbe8c7f7953fa1326~mv2.jpg' | relative_url }}" alt=""><p><a class="wu-action" href="{{ '/publications/' | relative_url }}">Explore Our Publications</a></p></div>
+</ul><img class="wu-research-image"
+     src="{{ '/images/wix-pages/glycan editing png.png' | relative_url | uri_escape }}"
+     alt="Cell-surface chemoenzymatic glycan editing"
+     style="display: block; width: auto; max-width: min(100%, 850px); height: auto; margin: 1.5rem auto;">
 </div>

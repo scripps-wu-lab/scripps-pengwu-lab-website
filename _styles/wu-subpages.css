@@ -14,7 +14,10 @@ main:has(.wu-home) > section.background {
 }
 
 header.wu-site-header {
-  position: relative !important;
+  position: sticky !important;
+  top: 0;
+  z-index: 20;
+  isolation: isolate;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -64,9 +67,37 @@ header.wu-site-header nav a[aria-current="page"] { color: #3948a0; }
 .wu-person p, .wu-person h3 { margin: 0 0 0.45rem; }
 .wu-role { font-size: .9rem; }
 .wu-prose { max-width: 76ch; margin: 0 auto; }
-.wu-publications p { padding: 0.85rem 0; border-bottom: 1px solid #dedee8; overflow-wrap: anywhere; }
+.wu-prose.wu-publications > p {
+  margin: 0;
+  padding: 0.17rem 0;
+  border-bottom: 1px solid #dedee8;
+  overflow-wrap: anywhere;
+}
 .wu-contact p { text-align: center; margin: 0.6rem 0; }
 .wu-research-image { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; }
 .wu-action { display: inline-block; padding: 0.65rem 1.2rem; background: #3948a0; color: #fff; text-decoration: none; }
 @media (max-width: 720px) { .wu-team { grid-template-columns: repeat(2,minmax(0,1fr)); } .wu-pi { gap: 1rem; } }
 @media (max-width: 460px) { .wu-team, .wu-pi { grid-template-columns: 1fr; } }
+
+/* Members headings */
+.wu-migrated > h1:first-child,
+.wu-migrated > .wu-centered,
+.wu-pi h2 {
+  font-weight: 800;
+}
+
+.wu-migrated > h1:first-child {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.wu-pi h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+}
+
+/* Publications title */
+.wu-migrated:has(.wu-publications) .wu-page-hero h1 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: clamp(1rem, 3vw, 2rem) 1rem 1rem;
+}

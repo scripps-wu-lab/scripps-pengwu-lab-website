@@ -49,7 +49,10 @@
     font-weight: 800;
     margin: 0 0 1.4rem;
   }
-  .wu-home .wu-center h2 { margin: 0 0 1.25rem; }
+ .wu-home .wu-center h2 {
+  margin: 0 0 1.25rem;
+  text-align: center;
+}
   .wu-home .wu-center p {
     max-width: 64ch;
     margin: 0 auto;

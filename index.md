@@ -2,7 +2,7 @@
 ---
 
 {% assign home = site.data["home-content"] %}
-{% assign logo = "/images/wix-home/4bddcf_3bc1eef2bd2749f6a623ee13c47308d2~mv2.jpg" %}
+{% assign logo = "/wix-home/4bddcf_3bc1eef2bd2749f6a623ee13c47308d2~mv2.jpg" %}
 {% assign logo_file = site.static_files | where: "path", logo | first %}
 
 # Welcome to the Wu Lab at Scripps Research
@@ -22,7 +22,7 @@
 ## Latest News & Events
 
 {% for item in home.news_gallery %}
-  {% assign photo = item.uri | prepend: "/images/wix-home/" %}
+  {% assign photo = item.uri | prepend: "/wix-home/" %}
   {% assign photo_file = site.static_files | where: "path", photo | first %}
   <figure>
     {% if photo_file %}

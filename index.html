@@ -514,7 +514,8 @@
   }
   .wu-home .wu-gallery {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    --news-columns: 4;
+    grid-template-columns: repeat(var(--news-columns), minmax(0, 1fr));
     gap: 1rem;
     align-items: start;
     margin: 0 auto;
@@ -547,12 +548,20 @@
     text-align: left;
   }
   @media (max-width: 780px) {
-    .wu-home .wu-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .wu-home .wu-gallery { --news-columns: 2; }
   }
   @media (max-width: 460px) {
-    .wu-home .wu-gallery { grid-template-columns: minmax(0, 1fr); max-width: 18rem; }
+    .wu-home .wu-gallery { --news-columns: 1; max-width: 18rem; }
   }
-  </style>
+  .wu-home .wu-gallery.is-masonry {
+    display: block;
+    position: relative;
+  }
+  .wu-home .wu-gallery.is-masonry > figure {
+    position: absolute;
+    margin: 0;
+  }
+</style>
 
 <div class="wu-home">
   <div class="wu-center wu-welcome">
@@ -870,6 +879,51 @@
     </div>
   </div>
 </div>
+
+<script>
+(() => {
+  const gallery = document.querySelector(".wu-home .wu-gallery");
+  if (!gallery) return;
+
+  const cards = Array.from(gallery.querySelectorAll(":scope > figure"));
+  if (!cards.length) return;
+
+  let frame;
+  function scheduleLayout() {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(layout);
+  }
+
+  function layout() {
+    const style = getComputedStyle(gallery);
+    const columns = Number(style.getPropertyValue("--news-columns"));
+    const gap = parseFloat(style.columnGap);
+    const width = (gallery.clientWidth - gap * (columns - 1)) / columns;
+    if (!(width > 0)) return;
+
+    gallery.classList.add("is-masonry");
+    for (const card of cards) card.style.width = width + "px";
+
+    const heights = Array(columns).fill(0);
+    for (const card of cards) {
+      const column = heights.indexOf(Math.min(...heights));
+      card.style.left = column * (width + gap) + "px";
+      card.style.top = heights[column] + "px";
+      heights[column] += card.getBoundingClientRect().height + gap;
+    }
+    gallery.style.height = Math.max(...heights) - gap + "px";
+  }
+
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(scheduleLayout);
+    for (const card of cards) observer.observe(card);
+  }
+
+  window.addEventListener("resize", scheduleLayout);
+  window.addEventListener("load", scheduleLayout);
+  scheduleLayout();
+})();
+</script>
   </section>
 
 

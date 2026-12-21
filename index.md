@@ -119,6 +119,7 @@
   @media (max-width: 460px) {
     .wu-home .wu-gallery { grid-template-columns: minmax(0, 1fr); max-width: 18rem; }
   }
+  </style>
 <div class="wu-home">
   <div class="wu-center wu-welcome">
     <h1>Welcome to the Wu Lab<br>at Scripps Research</h1>

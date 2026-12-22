@@ -69,7 +69,7 @@ header.wu-site-header nav a[aria-current="page"] { color: #3948a0; }
 .wu-prose { max-width: 76ch; margin: 0 auto; }
 .wu-prose.wu-publications > p {
   margin: 0;
-  padding: 0.17rem 0;
+  padding: 0.35rem 0;
   border-bottom: 1px solid #dedee8;
   overflow-wrap: anywhere;
 }

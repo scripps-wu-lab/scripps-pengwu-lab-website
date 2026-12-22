@@ -9,10 +9,10 @@ nav:
 </div>
 
 <script>
-  document.querySelectorAll('.wu-publications a').forEach((link) => {
-    if (link.hostname === 'doi.org' || link.hostname === 'dx.doi.org') {
-      link.target = '_blank';
-      link.relList.add('noopener');
-    }
+  document.querySelectorAll(
+    '.wu-publications a[href^="https://doi.org/"], .wu-publications a[href^="https://dx.doi.org/"]'
+  ).forEach(function (link) {
+    link.setAttribute('target', '_blank');
+    link.relList.add('noopener');
   });
 </script>

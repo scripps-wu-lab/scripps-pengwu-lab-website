@@ -133,7 +133,7 @@
               <p>{{ item.description | escape }}</p>
             {% endif %}
             {% if item.link and item.link != "" %}
-  <p><a href="{{ item.link | escape }}">{{ item.link_text | default: "Read more" | escape }}</a></p>
+  <p><a href="{{ item.link | escape }}" target="_blank" rel="noopener">{{ item.link_text | default: "Read more" | escape }}</a></p>
 {% endif %}
           </figcaption>
         </figure>
